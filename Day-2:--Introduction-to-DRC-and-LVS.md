@@ -62,6 +62,29 @@ Extracting a SPICE netlist from magic
 ![with_new_test_property](https://user-images.githubusercontent.com/115497145/195987650-82734312-8d5a-481e-85ba-bf09f55e65d1.PNG)
 
 
+RC Extraction,
+
+![rc_extraction](https://user-images.githubusercontent.com/115497145/195987884-2d2f1989-1452-4745-ae4b-290aab89d631.PNG)
+
+DRC Error,
+
+![drc error](https://user-images.githubusercontent.com/115497145/195987920-c816f0a8-55ae-4bc1-ab41-d0aa1f8ccd41.PNG)
+
+![DRC](https://user-images.githubusercontent.com/115497145/195987953-2e20d038-a717-4a16-9eb6-b2bae38a026b.PNG)
+
+Setup for lvs,
+
+![lvs](https://user-images.githubusercontent.com/115497145/195988012-8e7affbc-a86d-4b2b-9e7e-e5b7181ef35a.PNG)
+
+
+Creating an ECO & running xor
+
+
+![xor](https://user-images.githubusercontent.com/115497145/195988028-3556aeee-727f-44ad-a5f2-c6eb87eb066e.PNG)
+
+
+
+
 
 
 
