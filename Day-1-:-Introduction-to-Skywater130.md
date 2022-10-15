@@ -13,9 +13,9 @@ The libraries supported by open_pdks are:
 4. 3rd party libraries (ex: sky130_ml_xx_hd)
 
 **MAGIC**
-   Handles GDS DEF and LEF, Does extraction and layouts are created and managed.
-   Mainly used to check DRCs and the violations can be fixed by following the design rules.
-   The layout is drawn based on the parameters used.
+   * Handles GDS DEF and LEF, Does extraction and layouts are created and managed.
+   * Mainly used to check DRCs and the violations can be fixed by following the design rules.
+   * The layout is drawn based on the parameters used.
 The tool magic looks like this
 
 ![magic pv](https://user-images.githubusercontent.com/115497145/195980126-0d239ced-28c2-43fd-a971-574530d00ae7.PNG)
