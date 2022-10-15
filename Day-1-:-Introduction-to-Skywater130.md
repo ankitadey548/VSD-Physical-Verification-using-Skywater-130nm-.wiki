@@ -1,8 +1,8 @@
 **The tools used are**:
-1. magic
-2. xschem
-3. netgen
-4. ngspice
+* magic
+* xschem
+* netgen
+* ngspice
 
 
 
@@ -25,8 +25,16 @@ The libraries supported by open_pdks are:
     * tkcon console
     * layout window
 
+**Netgen**
+* LVS tool that compares the layout design with its schematic between netlists to verify the geometries.
+* Netgen will invoke one layout window & one console
+
 ![netgen pv](https://user-images.githubusercontent.com/115497145/195980148-aa0c3a58-1f96-46d5-8140-e6ea356071ce.PNG)
 ![netgen_noconsole pv](https://user-images.githubusercontent.com/115497145/195980155-206ee76e-ad28-468b-92d9-d68c5312923a.PNG)
+
+**Ngspice**
+* It is a Spice simulator, used to study the characteristics of the design
+* The ngspice tool looks like this,
 ![ngspice pv](https://user-images.githubusercontent.com/115497145/195980159-a3a19935-5b9c-438c-906e-3ecfb8d9105c.PNG)
 
 **Xschem** 
