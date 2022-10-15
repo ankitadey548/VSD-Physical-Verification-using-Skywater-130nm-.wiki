@@ -1,4 +1,16 @@
-Welcome to the VSD-Physical-Verification-using-Skywater-130nm- wiki!
+**The tools used are**:
+1. magic
+2. xschem
+3. netgen
+4. ngspice
+
+
+
+The libraries supported by open_pdks are:
+Digital standard cells (ex: sky130_fd_sc_hd)
+Primitive devices/analog (ex: sky130_fd_pr)
+I/O cells (ex: sky130_fd_io)
+3rd party libraries (ex: sky130_ml_xx_hd)
 
 ![all_tools_installation_ pv](https://user-images.githubusercontent.com/115497145/195980053-ba9e7e9b-2e1a-4e10-b259-f3ec7ebb2fc3.PNG)
 ![magic pv](https://user-images.githubusercontent.com/115497145/195980126-0d239ced-28c2-43fd-a971-574530d00ae7.PNG)
@@ -8,3 +20,4 @@ Welcome to the VSD-Physical-Verification-using-Skywater-130nm- wiki!
 ![netgen_noconsole pv](https://user-images.githubusercontent.com/115497145/195980155-206ee76e-ad28-468b-92d9-d68c5312923a.PNG)
 ![ngspice pv](https://user-images.githubusercontent.com/115497145/195980159-a3a19935-5b9c-438c-906e-3ecfb8d9105c.PNG)
 ![Xschem pv](https://user-images.githubusercontent.com/115497145/195980099-afb8f552-d8d7-42fc-a330-f98e498f36af.PNG)
+
