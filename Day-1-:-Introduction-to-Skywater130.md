@@ -35,6 +35,7 @@ The libraries supported by open_pdks are:
 **Ngspice**
 * It is a Spice simulator, used to study the characteristics of the design
 * The ngspice tool looks like this,
+
 ![ngspice pv](https://user-images.githubusercontent.com/115497145/195980159-a3a19935-5b9c-438c-906e-3ecfb8d9105c.PNG)
 
 **Xschem** 
