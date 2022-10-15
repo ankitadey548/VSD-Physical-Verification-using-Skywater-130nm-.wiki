@@ -7,10 +7,10 @@
 
 
 The libraries supported by open_pdks are:
-1. Digital standard cells (ex: sky130_fd_sc_hd)
-2. Primitive devices/analog (ex: sky130_fd_pr)
-3. I/O cells (ex: sky130_fd_io)
-4. 3rd party libraries (ex: sky130_ml_xx_hd)
+*  Digital standard cells (ex: sky130_fd_sc_hd)
+*  Primitive devices/analog (ex: sky130_fd_pr)
+*  I/O cells (ex: sky130_fd_io)
+*  3rd party libraries (ex: sky130_ml_xx_hd)
 
 **MAGIC**
    * Handles GDS DEF and LEF, Does extraction and layouts are created and managed.
