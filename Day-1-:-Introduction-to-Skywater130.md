@@ -16,7 +16,7 @@ The libraries supported by open_pdks are:
    * Handles GDS DEF and LEF, Does extraction and layouts are created and managed.
    * Mainly used to check DRCs and the violations can be fixed by following the design rules.
    * The layout is drawn based on the parameters used.
-The tool magic looks like this
+   * The tool magic looks like this
 
 ![magic pv](https://user-images.githubusercontent.com/115497145/195980126-0d239ced-28c2-43fd-a971-574530d00ae7.PNG)
 ![magic_with_nocon_nolayout pv](https://user-images.githubusercontent.com/115497145/195980134-b8b9f7a5-1e37-4b8e-9aea-821c09005dfe.PNG)
