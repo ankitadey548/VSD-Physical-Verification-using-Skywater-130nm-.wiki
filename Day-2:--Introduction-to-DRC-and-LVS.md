@@ -1,4 +1,4 @@
-**Design Inverter **
+**Design Inverter**
 
 Opening magic,
 
@@ -20,5 +20,6 @@ Inverter testbench,
 
 ![inverter_tb](https://user-images.githubusercontent.com/115497145/195982275-1daca4be-f5ac-4e45-9228-fdc3231d279f.PNG)
 
-inverter graph,
+Inverter graph,
+
 ![inverter_graph](https://user-images.githubusercontent.com/115497145/195982252-6a64af22-828d-45a0-a835-5c8f60a3e0b6.PNG)
