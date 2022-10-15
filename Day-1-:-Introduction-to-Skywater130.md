@@ -12,7 +12,12 @@ The libraries supported by open_pdks are:
 3. I/O cells (ex: sky130_fd_io)
 4. 3rd party libraries (ex: sky130_ml_xx_hd)
 
-![all_tools_installation_ pv](https://user-images.githubusercontent.com/115497145/195980053-ba9e7e9b-2e1a-4e10-b259-f3ec7ebb2fc3.PNG)
+**MAGIC**
+   Handles GDS DEF and LEF, Does extraction and layouts are created and managed.
+   Mainly used to check DRCs and the violations can be fixed by following the design rules.
+   The layout is drawn based on the parameters used.
+The tool magic looks like this
+
 ![magic pv](https://user-images.githubusercontent.com/115497145/195980126-0d239ced-28c2-43fd-a971-574530d00ae7.PNG)
 ![magic_with_nocon_nolayout pv](https://user-images.githubusercontent.com/115497145/195980134-b8b9f7a5-1e37-4b8e-9aea-821c09005dfe.PNG)
 ![magic_wnoconsole pv](https://user-images.githubusercontent.com/115497145/195980142-2c01be65-afb3-40b2-895b-47ca10689ee3.PNG)
