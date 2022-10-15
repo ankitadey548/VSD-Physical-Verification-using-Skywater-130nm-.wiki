@@ -7,10 +7,10 @@
 
 
 The libraries supported by open_pdks are:
-Digital standard cells (ex: sky130_fd_sc_hd)
-Primitive devices/analog (ex: sky130_fd_pr)
-I/O cells (ex: sky130_fd_io)
-3rd party libraries (ex: sky130_ml_xx_hd)
+1. Digital standard cells (ex: sky130_fd_sc_hd)
+2. Primitive devices/analog (ex: sky130_fd_pr)
+3. I/O cells (ex: sky130_fd_io)
+4. 3rd party libraries (ex: sky130_ml_xx_hd)
 
 ![all_tools_installation_ pv](https://user-images.githubusercontent.com/115497145/195980053-ba9e7e9b-2e1a-4e10-b259-f3ec7ebb2fc3.PNG)
 ![magic pv](https://user-images.githubusercontent.com/115497145/195980126-0d239ced-28c2-43fd-a971-574530d00ae7.PNG)
